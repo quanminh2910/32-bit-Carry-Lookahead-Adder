@@ -1,0 +1,7 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+D:/zip bomb/soc_lab2/soc_lab2.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+D:/zip bomb/soc_lab2/soc_lab2.srcs/sources_1/imports/cla/cla.v,1763885652,verilog,,D:/zip bomb/soc_lab2/soc_lab2.srcs/sources_1/new/tb_cla.v,,cla;gp1;gp4;gp8,,,../../../../../../VIVADO/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/zip bomb/soc_lab2/soc_lab2.srcs/sources_1/new/tb_cla.v,1764256191,verilog,,,,tb_cla,,,../../../../../../VIVADO/2025.1/Vivado/data/rsb/busdef,,,,,
